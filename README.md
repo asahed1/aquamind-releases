@@ -2,7 +2,9 @@
 
 Aplikasi manajemen kualitas air tambak udang vaname. Ringan, bisa dipakai offline, dan siap di lapangan.
 
-**Platform:** Web PWA + Android (Trusted Web Activity) · **Versi APK terbaru:** lihat [Releases](../../releases)
+**Platform:** Web PWA + Android (Trusted Web Activity) · **APK terbaru:** [Releases](../../releases)
+
+🇮🇩 Bahasa Indonesia · [🇬🇧 English](README.en.md)
 
 ---
 
@@ -11,6 +13,18 @@ Aplikasi manajemen kualitas air tambak udang vaname. Ringan, bisa dipakai offlin
 AquaMind membantu pembudidaya mencatat pengukuran harian kolam, menghitung indeks kualitas air dan risiko secara otomatis, memantau tren, serta membuat laporan periode untuk klien atau manajemen.
 
 Dirancang untuk dipakai di pinggir tambak: layar HP, sinar matahari, tangan basah, dan jaringan yang tidak selalu stabil.
+
+---
+
+## Tampilan
+
+| Ringkasan | Monitoring |
+|---|---|
+| <img src="docs/screenshots/ringkasan.png" width="320" alt="Ringkasan AquaMind"> | <img src="docs/screenshots/monitoring.png" width="320" alt="Monitoring AquaMind"> |
+
+| Input Data | Laporan |
+|---|---|
+| <img src="docs/screenshots/input-data.png" width="320" alt="Input Data AquaMind"> | <img src="docs/screenshots/laporan.png" width="320" alt="Laporan AquaMind"> |
 
 ---
 
@@ -72,7 +86,7 @@ APK memuat konten web terbaru, jadi perbaikan aplikasi langsung ikut tanpa memas
 |---|---|
 | Full / Admin | Baca dan tulis semua data, pengaturan kolam & siklus, backup/restore |
 | Latest | Input reading pada siklus aktif; tanpa pengaturan |
-| Viewer | Baca rata saja untuk farm yang diizinkan |
+| Viewer | Baca saja untuk farm yang diizinkan |
 
 ---
 
@@ -102,7 +116,8 @@ Proprietary. Hak cipta dilindungi. Lihat `LICENSE` pada repositori aplikasi. Dil
 
 ## Kontak
 
-`@itsmehedy21`
+- GitHub: [@asahed1](https://github.com/asahed1)
+- WhatsApp: [+62 857-5535-9592](https://wa.me/6285755359592)
 
 ---
 
