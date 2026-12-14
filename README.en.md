@@ -26,6 +26,20 @@ It is designed for pond-side use: phone screens, bright sunlight, wet hands, and
 |---|---|
 | <img src="docs/screenshots/input-data.png" width="320" alt="AquaMind data entry screen"> | <img src="docs/screenshots/laporan.png" width="320" alt="AquaMind reports screen"> |
 
+### Monitoring & Intelligence visuals
+
+| Monitoring · DOC hero | Monitoring · parameter charts |
+|---|---|
+| <img src="docs/screenshots/monitoring-hero.png" width="320" alt="Monitoring with DOC selector"> | <img src="docs/screenshots/monitoring-param-charts.png" width="320" alt="Monitoring parameter charts"> |
+
+| Pond comparison | Dual-axis per DOC |
+|---|---|
+| <img src="docs/screenshots/monitoring-compare.png" width="320" alt="Pond comparison"> | <img src="docs/screenshots/monitoring-dual.png" width="320" alt="Dual-axis per DOC"> |
+
+| Intelligence · Interaction cluster |
+|---|
+| <img src="docs/screenshots/intelligence-cluster.png" width="320" alt="Interaction cluster and biological constraint"> |
+
 ---
 
 ## Features
