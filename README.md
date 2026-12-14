@@ -26,6 +26,20 @@ Dirancang untuk dipakai di pinggir tambak: layar HP, sinar matahari, tangan basa
 |---|---|
 | <img src="docs/screenshots/input-data.png" width="320" alt="Input Data AquaMind"> | <img src="docs/screenshots/laporan.png" width="320" alt="Laporan AquaMind"> |
 
+### Grafik Monitoring & Intelligence
+
+| Monitoring · hero DOC | Monitoring · grafik parameter |
+|---|---|
+| <img src="docs/screenshots/monitoring-hero.png" width="320" alt="Monitoring dengan DOC selector"> | <img src="docs/screenshots/monitoring-param-charts.png" width="320" alt="Grafik parameter monitoring"> |
+
+| Perbandingan kolam | Dual-axis per DOC |
+|---|---|
+| <img src="docs/screenshots/monitoring-compare.png" width="320" alt="Perbandingan kolam"> | <img src="docs/screenshots/monitoring-dual.png" width="320" alt="Dual-axis per DOC"> |
+
+| Intelligence · Klaster Interaksi |
+|---|
+| <img src="docs/screenshots/intelligence-cluster.png" width="320" alt="Klaster interaksi dan constraint kausalitas biologis"> |
+
 ---
 
 ## Fitur
